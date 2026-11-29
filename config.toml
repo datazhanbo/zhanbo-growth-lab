@@ -2,6 +2,8 @@ baseURL = "https://abtest.chat/"
 title = "展博增长实验室 | 增长决策可信度诊断"
 languageCode = "zh-CN"
 defaultContentLanguage = "zh"
+# 中文按字计词，否则阅读时长与字数统计被严重低估
+hasCJKLanguage = true
 theme = "PaperMod"
 enableRobotsTXT = true
 enableEmoji = true
@@ -60,6 +62,13 @@ canonifyURLs = false
     name = "文章"
     url = "/posts/"
     weight = 40
+
+  # 白皮书：知识地图 + 洞察钩子（lead magnet）；夹在「文章」与「关于」之间——
+  # 比塞进文章列表更可发现，又不抢「服务/预约」主转化位。
+  [[menu.main]]
+    name = "白皮书"
+    url = "/whitepaper/"
+    weight = 45
 
   [[menu.main]]
     name = "关于"

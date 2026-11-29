@@ -6,3 +6,6 @@
 # 本地预览/hugo 缓存
 .hugo_build.lock
 *.log
+# 本地工作台（PDF 构建、公众号 draft）与 agent 记忆，不入公开仓库
+/project/
+/.workbuddy/

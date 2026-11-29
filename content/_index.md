@@ -15,6 +15,7 @@ draft: false
     <p class="hero-cta-line">数字对不上，预算不敢加？<a href="/tools/checkup/" data-ga-event="hero_cta_click" data-ga-params='{"tool":"ad_checkup"}'>先查数据可信度 →</a></p>
     <p class="hero-cta-line">实验开了不少，没人敢采信？<a href="/tools/experiment-checkup/" data-ga-event="hero_cta_click" data-ga-params='{"tool":"experiment_checkup"}'>先查实验能力缺口 →</a></p>
     <p class="hero-cta-line">问题说不清，也不知道找谁？<a href="/services/#apply" data-ga-event="hero_cta_click" data-ga-params='{"tool":"scenario_form"}'>留一个具体场景 →</a></p>
+    <p class="hero-cta-line hero-cta-secondary">想先看我们怎么切问题？<a href="/whitepaper/" data-ga-event="hero_cta_click" data-ga-params='{"tool":"whitepaper"}'>增长决策知识地图（白皮书）→</a></p>
   </div>
   <p class="hero-proof">只读诊断按小时 · 不做代投 · 不做人月外包</p>
 </section>
@@ -32,6 +33,8 @@ draft: false
 | 融资 / 预算会 / 董事会前要把增长讲清楚 | 缺少一套能在管理层对齐的共同语言 | 一份可直接进立项会的问题地图、优先级和分阶段建设建议 |
 
 30 秒内如果发现"这就是我团队的问题"，直接回顶部做对应自检；想先看完整诊断范围，见 [→ 增长决策可信度诊断](/services/decision-credibility-diagnostic/)。
+
+增长决策知识库的压缩脱敏版：[增长决策可信度白皮书](/whitepaper/)。
 
 ---
 
@@ -111,15 +114,14 @@ draft: false
 
 ---
 
-<a id="apply"></a>
-
-## 下一步：提交自检结果，预约适配沟通 / 工作坊
+<h2 id="apply">下一步：提交自检结果，预约适配沟通 / 工作坊</h2>
 
 先在上方完成对应自检，也可以直接在下面留言。我会在 1 个工作日内回复，判断适合免费适配沟通、按小时诊断，还是先开工作坊对齐。
 
 {{< prequal_form >}}
 
 - 想先看完整产品范围？→ [增长决策可信度诊断](/services/decision-credibility-diagnostic/)
+- 想先拿知识地图与洞察清单？→ [增长决策可信度白皮书](/whitepaper/)
 - 想看方法论如何落地？→ [案例与实践](/work/)
 - 想先了解人和判断？→ [关于展博](/about/)
 - 邮件：**zanhe@139.com** ｜ 公众号：**展博增长实验室** ｜ GitHub：[@datazhanbo](https://github.com/datazhanbo)
@@ -135,6 +137,7 @@ draft: false
 .hero-cta-line { margin: 0 0 6px; font-size: .96rem; line-height: 1.6; color: var(--secondary); }
 .hero-cta-line a { margin-left: 8px; color: var(--primary); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--primary); padding-bottom: 1px; }
 .hero-cta-line a:hover { background: rgba(8,145,178,.08); }
+.hero-cta-secondary { opacity: .92; font-size: .9rem !important; }
 .md-content .hero-proof { margin: 0; font-size: .88rem; color: var(--secondary); line-height: 1.6; }
 @media (max-width: 640px) {
   .hero { padding-top: 2px; }

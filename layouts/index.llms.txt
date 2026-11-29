@@ -15,6 +15,12 @@
 - [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
 {{- end }}
 
+## 白皮书
+
+{{- with site.GetPage "/whitepaper" }}
+- [{{ .Title }}]({{ .Permalink }}): {{ .Description }}
+{{- end }}
+
 ## 免费工具与自检
 
 {{- with site.GetPage "/checklist" }}

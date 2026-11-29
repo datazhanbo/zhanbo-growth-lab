@@ -6,6 +6,7 @@
 {{- $pages := slice }}
 {{- with site.GetPage "/about" }}{{ $pages = $pages | append . }}{{ end }}
 {{- with site.GetPage "/faq" }}{{ $pages = $pages | append . }}{{ end }}
+{{- with site.GetPage "/whitepaper" }}{{ $pages = $pages | append . }}{{ end }}
 {{- range where site.RegularPages "Section" "services" }}{{ $pages = $pages | append . }}{{ end }}
 {{- with site.GetPage "/checklist" }}{{ $pages = $pages | append . }}{{ end }}
 {{- range where site.RegularPages "Section" "tools" }}{{ $pages = $pages | append . }}{{ end }}
