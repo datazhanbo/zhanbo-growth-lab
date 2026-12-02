@@ -1,0 +1,113 @@
+{{/* PM OS 1v1 预约意向（Netlify Forms） */}}
+<form
+  name="pm-os-1v1"
+  method="POST"
+  data-netlify="true"
+  netlify-honeypot="bot-field"
+  action="/pm-os/thanks/"
+  class="pm-os-form"
+>
+  <input type="hidden" name="form-name" value="pm-os-1v1" />
+  <p class="pm-os-form-hp"><label>不要填写这一栏<input name="bot-field" /></label></p>
+
+  <div class="pm-os-form-row">
+    <label><span>怎么称呼你 <em>*</em></span><input type="text" name="name" required maxlength="40" placeholder="姓名或花名" /></label>
+    <label><span>微信或邮箱 <em>*</em></span><input type="text" name="contact" required maxlength="120" placeholder="用于确认时间与沟通范围" /></label>
+  </div>
+
+  <div class="pm-os-form-row">
+    <label>
+      <span>你目前的角色 <em>*</em></span>
+      <select name="role" required>
+        <option value="">请选择</option>
+        <option>数据产品经理</option>
+        <option>发行产品经理</option>
+        <option>增长产品经理</option>
+        <option>其他产品 / 业务角色</option>
+      </select>
+    </label>
+    <label>
+      <span>本次想选的主线 <em>*</em></span>
+      <select name="focus" required>
+        <option value="">请选择</option>
+        <option>职业进阶：跳槽 / 转轨 / 内部升维</option>
+        <option>平台建设：AB / 实验平台</option>
+        <option>平台建设：BI / 指标与语义层</option>
+        <option>平台建设：发行 / 买量 / 变现平台</option>
+        <option>AI 协作与岗位能力升级</option>
+        <option>还没确定，希望一起判断</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="pm-os-form-row">
+    <label>
+      <span>目前 AI 用到什么程度</span>
+      <select name="ai_stage">
+        <option value="">请选择（可留空）</option>
+        <option>还没有进入实际工作</option>
+        <option>主要用于个人问答与文档</option>
+        <option>已有个人 Agent / 工作流</option>
+        <option>正在负责团队或平台级 AI 规划</option>
+      </select>
+    </label>
+    <label>
+      <span>最想解决哪类问题 <em>*</em></span>
+      <select name="challenge" required>
+        <option value="">请选择</option>
+        <option>职业方向与下一跳能力证据</option>
+        <option>平台现状与建设优先级</option>
+        <option>平台如何从传统做法走向 Agent</option>
+        <option>上下游协作与责任边界</option>
+        <option>从中后台交付转向业务结果</option>
+      </select>
+    </label>
+  </div>
+
+  <label>
+    <span>一个真实场景 <em>*</em></span>
+    <textarea name="scenario" required rows="4" maxlength="800" placeholder="职业主线可以写目标岗位、已有经历和卡点；平台主线可以写当前系统、使用者、关键决策与最难推进的一段。"></textarea>
+  </label>
+
+  <label>
+    <span>这次最想推动的一个结果 <em>*</em></span>
+    <input type="text" name="outcome" required maxlength="300" placeholder="例如：确定目标岗位并补齐 3 个证据；或明确平台下一个优先级、决策人与验收方式" />
+  </label>
+
+  <div class="pm-os-form-row">
+    <label>
+      <span>期望沟通方式 <em>*</em></span>
+      <select name="meeting_mode" required>
+        <option value="">请选择</option>
+        <option>线上视频</option>
+        <option>线下见面</option>
+        <option>都可以</option>
+      </select>
+    </label>
+    <label><span>方便的时间 <em>*</em></span><input type="text" name="availability" required maxlength="160" placeholder="可给 2–3 个时段，如周四晚 / 周六下午" /></label>
+  </div>
+
+  <label><span>地点 <em>*</em></span><input type="text" name="location" required maxlength="160" placeholder="线上填「线上」；线下填城市与方便的区域" /></label>
+
+  <button type="submit" class="pm-os-form-submit">提交预约意向 →</button>
+  <p class="pm-os-form-note">提交后 1 个工作日内回复，先确认场景是否适合，再协调时间、地点、费用与沟通范围。</p>
+</form>
+
+<style>
+.pm-os-form { margin: 18px 0 8px; padding: 22px; border: 1px solid var(--border); border-radius: 14px; background: var(--entry); }
+.pm-os-form-hp { display: none !important; }
+.pm-os-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pm-os-form label { display: block; margin: 0 0 14px; color: var(--primary); font-size: .92rem; }
+.pm-os-form label > span { display: block; margin-bottom: 7px; font-weight: 600; }
+.pm-os-form em { color: #dc2626; font-style: normal; }
+.pm-os-form input[type="text"], .pm-os-form select, .pm-os-form textarea { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--theme); color: var(--primary); font-family: inherit; font-size: .95rem; }
+.pm-os-form textarea { resize: vertical; line-height: 1.6; }
+.pm-os-form input:focus, .pm-os-form select:focus, .pm-os-form textarea:focus { outline: none; border-color: #0891b2; box-shadow: 0 0 0 3px rgba(8,145,178,.15); }
+.pm-os-form-submit { width: 100%; margin-top: 4px; padding: 13px 22px; border: 0; border-radius: 10px; background: #0891b2; color: #fff; font-size: 1rem; font-weight: 700; cursor: pointer; }
+.pm-os-form-submit:hover { background: #0e7490; }
+.md-content .pm-os-form-note { margin: 10px 0 0; color: var(--secondary); font-size: .82rem; line-height: 1.6; }
+@media (max-width: 640px) {
+  .pm-os-form { padding: 17px; }
+  .pm-os-form-row { grid-template-columns: 1fr; gap: 0; }
+}
+</style>

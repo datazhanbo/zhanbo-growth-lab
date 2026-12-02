@@ -54,9 +54,21 @@ canonifyURLs = false
     weight = 20
 
   [[menu.main]]
+    identifier = "consulting"
     name = "1v1 咨询"
-    url = "/personal-os/"
     weight = 25
+
+  [[menu.main]]
+    parent = "consulting"
+    name = "Personal OS · 普惠个人工作台"
+    url = "/personal-os/"
+    weight = 10
+
+  [[menu.main]]
+    parent = "consulting"
+    name = "PM OS · 产品进阶"
+    url = "/pm-os/"
+    weight = 20
 
   [[menu.main]]
     name = "案例"

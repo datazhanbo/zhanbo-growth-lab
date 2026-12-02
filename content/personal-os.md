@@ -172,6 +172,7 @@ Chatbot 问答
       <li>只想收一份热门工具榜或万能提示词</li>
       <li>希望把内容代写、账号代发或业务决策全部外包</li>
       <li>希望一次咨询搭完所有自动化和企业级系统</li>
+      <li>想聚焦数据、发行或增长 PM 的职业进阶与平台建设：请选择 <a href="/pm-os/">PM OS（数据与增长产品工作台）</a></li>
       <li>需要组织权限、数据治理与跨部门决策诊断的团队；这类问题请走<a href="/services/decision-credibility-diagnostic/">增长决策可信度诊断</a></li>
     </ul>
   </div>

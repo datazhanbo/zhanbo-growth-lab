@@ -7,7 +7,7 @@ comments: false
 hideMeta: true
 ShowBreadCrumbs: false
 ShowPostNavLinks: false
-robots: "noindex"
+robotsNoIndex: true
 url: "/personal-os/thanks/"
 ---
 
