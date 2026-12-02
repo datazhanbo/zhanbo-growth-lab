@@ -54,6 +54,11 @@ canonifyURLs = false
     weight = 20
 
   [[menu.main]]
+    name = "1v1 咨询"
+    url = "/personal-os/"
+    weight = 25
+
+  [[menu.main]]
     name = "案例"
     url = "/work/"
     weight = 30

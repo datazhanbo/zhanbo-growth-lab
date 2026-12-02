@@ -1,0 +1,114 @@
+{{/* Personal OS 1v1 预约意向（Netlify Forms） */}}
+<form
+  name="personal-os-setup"
+  method="POST"
+  data-netlify="true"
+  netlify-honeypot="bot-field"
+  action="/personal-os/thanks/"
+  class="pos-form"
+>
+  <input type="hidden" name="form-name" value="personal-os-setup" />
+  <p class="pos-form-hp">
+    <label>不要填写这一栏<input name="bot-field" /></label>
+  </p>
+
+  <div class="pos-form-row">
+    <label>
+      <span>怎么称呼你 <em>*</em></span>
+      <input type="text" name="name" required maxlength="40" placeholder="姓名或花名" />
+    </label>
+    <label>
+      <span>微信或邮箱 <em>*</em></span>
+      <input type="text" name="contact" required maxlength="120" placeholder="用于确认时间、地点与范围" />
+    </label>
+  </div>
+
+  <div class="pos-form-row">
+    <label>
+      <span>你目前的阶段 <em>*</em></span>
+      <select name="stage" required>
+        <option value="">请选择</option>
+        <option>还没开始，不知道从哪里入手</option>
+        <option>用过 Chatbot，但还停留在问答</option>
+        <option>试过一些 Agent / 工具，没有稳定效果</option>
+        <option>已有个人工作流，想继续升级</option>
+      </select>
+    </label>
+    <label>
+      <span>当前最卡的一项 <em>*</em></span>
+      <select name="obstacle" required>
+        <option value="">请选择</option>
+        <option>不知道从哪里开始</option>
+        <option>担心模型、Token 与订阅费用</option>
+        <option>看不到实际效果</option>
+        <option>工具太散，串不成工作流</option>
+        <option>想进阶 Browser / Computer Use</option>
+        <option>其他</option>
+      </select>
+    </label>
+  </div>
+
+  <label>
+    <span>最想交给 Agent 的一件真实任务 <em>*</em></span>
+    <textarea
+      name="task"
+      required
+      rows="4"
+      maxlength="800"
+      placeholder="例如：每周都要把收藏的文章整理成研究简报；每天重复看投放报表、找异常。请尽量写清输入材料、现在怎么做，以及希望得到什么产出。"
+    ></textarea>
+  </label>
+
+  <label>
+    <span>现有设备、账号与工具（可选）</span>
+    <input type="text" name="current_stack" maxlength="300" placeholder="例如：Mac；已有 ChatGPT；用过 Claude Code；资料主要在飞书 / Notion" />
+  </label>
+
+  <div class="pos-form-row">
+    <label>
+      <span>期望咨询方式 <em>*</em></span>
+      <select name="meeting_mode" required>
+        <option value="">请选择</option>
+        <option>线上视频</option>
+        <option>线下见面</option>
+        <option>都可以</option>
+      </select>
+    </label>
+    <label>
+      <span>方便的时间 <em>*</em></span>
+      <input type="text" name="availability" required maxlength="160" placeholder="可给 2–3 个时段，如周四晚 / 周六下午" />
+    </label>
+  </div>
+
+  <label>
+    <span>地点 <em>*</em></span>
+    <input type="text" name="location" required maxlength="160" placeholder="线上填「线上」；线下填城市与方便的区域" />
+  </label>
+
+  <button type="submit" class="pos-form-submit">提交预约意向 →</button>
+  <p class="pos-form-note">提交后 1 个工作日内回复，先确认任务是否适合，再协调时间、地点、费用与交付范围。</p>
+</form>
+
+<style>
+.pos-form { margin: 18px 0 8px; padding: 22px; border: 1px solid var(--border); border-radius: 14px; background: var(--entry); }
+.pos-form-hp { display: none !important; }
+.pos-form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.pos-form label { display: block; margin: 0 0 14px; color: var(--primary); font-size: .92rem; }
+.pos-form label > span { display: block; margin-bottom: 7px; font-weight: 600; }
+.pos-form em { color: #dc2626; font-style: normal; }
+.pos-form input[type="text"], .pos-form select, .pos-form textarea {
+  width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--theme); color: var(--primary); font-family: inherit; font-size: .95rem;
+}
+.pos-form textarea { resize: vertical; line-height: 1.6; }
+.pos-form input:focus, .pos-form select:focus, .pos-form textarea:focus {
+  outline: none; border-color: #0891b2; box-shadow: 0 0 0 3px rgba(8,145,178,.15);
+}
+.pos-form-submit { width: 100%; margin-top: 4px; padding: 13px 22px; border: 0; border-radius: 10px; background: #0891b2; color: #fff; font-size: 1rem; font-weight: 700; cursor: pointer; }
+.pos-form-submit:hover { background: #0e7490; }
+.md-content .pos-form-note { margin: 10px 0 0; color: var(--secondary); font-size: .82rem; line-height: 1.6; }
+@media (max-width: 640px) {
+  .pos-form { padding: 17px; }
+  .pos-form-row { grid-template-columns: 1fr; gap: 0; }
+}
+</style>
