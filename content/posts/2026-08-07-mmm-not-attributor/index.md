@@ -21,6 +21,13 @@ ShowPostNavLinks: true
 ShowWordCount: true
 ShowRssButtonInSectionTermList: true
 UseHugoToc: true
+faq:
+  - q: "MMM 和归因模型有什么区别？"
+    a: "MMM 是预算组合优化器，回答下季度钱怎么分；归因回答这笔转化记在谁头上。两套尺子回答不同问题，不能互相替代验收。"
+  - q: "为什么花几十万建的 MMM 最后进了抽屉？"
+    a: "最常见是需求与验收错配：立项时要看清预算组合，验收却拿 campaign ROAS 卡模型。尺子错了，模型再漂亮也会被弃用。"
+  - q: "什么时候该用增量验证而不是再调 MMM？"
+    a: "当你需要证明「多花这一笔有没有净增量」时，用 geo-holdout / iROAS 等增量设计；MMM 不负责单笔 campaign 因果裁决。"
 cover:
   image: "cover.png"
   alt: "MMM 不是归因器"

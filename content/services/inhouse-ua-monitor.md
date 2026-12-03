@@ -7,6 +7,13 @@ draft: false
 comments: false
 tags: ["Inhouse UA", "UA-Monitor", "Agentic UA", "买量", "数据主权"]
 categories: ["增长服务"]
+faq:
+  - q: "出海团队想搭 Inhouse UA 数据底座，怎么做？"
+    a: "按 8–12 周建 Inhouse 数据底座 + 通用 ROI 报表 + 盯盘规则引擎 + 优化师 Action List 闭环。先对齐口径与唯一事实源，再谈自动化盯盘；不做代投、不做纯 BI 外包。"
+  - q: "什么规模适合做 Inhouse UA，而不是继续靠 MMP 后台？"
+    a: "通常是已有稳定投放与 UA 团队、月消耗大致在 $10 万–$500 万、三套数据长期对不上、并希望在 Agentic UA 时代握住数据主权的团队。"
+  - q: "Inhouse 之后还要不要 MMP？"
+    a: "要。MMP 仍可做归因与合作接口，但 impression 级成本、收入对账与增量裁决应回流到自己的数仓——能力可以租，裁判不能租。"
 ---
 
 8-12 周内,把付费投放从"多后台切换 + 三套数据打架"升级为「Inhouse 数据底座 + 通用 ROI 报表 + 盯盘规则引擎 + 优化师 Action List 闭环」的可信增长体系。
